@@ -2,14 +2,13 @@
   <img src="banner.gif" alt="Header Banner" width="100%" />
 </p>
 
-<h3 align="center">Hi , I'm Lau Hui Henk!👋</h3>
+<h3 align="center">Hi, I'm Lau Hui Henk! 👋</h3>
 
 <p align="center">
   Third-Year Cybersecurity student at Taylor's University 🎓<br/>
-  Interested on Blue Team, Cyber Risk and building practical detection & Network Analysis Tools🛡️
+  Interested in Blue Team, Cyber Risk, and building practical detection & Network Analysis Tools 🛡️
 </p>
 
-<!-- Socials / LinkedIn -->
 <p align="center">
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
