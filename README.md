@@ -52,9 +52,9 @@
 <h3 align="center">My GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=lhh0627&theme=tokyonight&hide_border=true" alt="GitHub streak" />
   <br/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FYOUR_GITHUB_USERNAME&query=%24.public_repos&label=Public%20Projects&color=58A6FF&style=for-the-badge&logo=github" alt="Number of public projects" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flhh0627&query=%24.public_repos&label=Public%20Projects&color=58A6FF&style=for-the-badge&logo=github" alt="Number of public projects" />
 </p>
 
 
