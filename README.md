@@ -1,23 +1,32 @@
-
 <p align="center">
   <img src="banner.gif" alt="Header Banner" width="100%" />
 </p>
 
-<h3 align="center">Hi there! 👋</h3>
+<h3 align="center">Hi there, I'm HuiHenk! 👋</h3>
 
 <p align="center">
-  Cybersecurity & Computer Science student passionate about Blue Team security, cloud architecture, and building practical detection tools.
+  Third-Year Cybersecurity student at Taylor's University 🎓<br/>
+  Focused on Blue Team operations, cloud security, and building practical detection & network analysis tools 🛡️
 </p>
 
-<h3 align="center">Technology Stack</h3>
+<!-- Socials / LinkedIn -->
+<p align="center">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+</p>
+
+<h3 align="center">Skills & Technology Stack</h3>
 
 <p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="Bash" />
+  <img src="https://shields.io" alt="Kali Linux" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="Linux" />
+  <img src="https://shields.io" alt="AWS" />
+  <img src="https://shields.io" alt="Wireshark" />
+  <img src="https://shields.io" alt="Git" />
 </p>
 
 <h3 align="center">My GitHub Stats</h3>
@@ -30,3 +39,4 @@
 <p align="center">
   <img src="https://demolab.com" />
 </p>
+
