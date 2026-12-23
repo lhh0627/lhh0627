@@ -2,11 +2,11 @@
   <img src="banner.gif" alt="Header Banner" width="100%" />
 </p>
 
-<h3 align="center">Hi there, I'm HuiHenk! 👋</h3>
+<h3 align="center">Hi , I'm Lau Hui Henk!👋</h3>
 
 <p align="center">
   Third-Year Cybersecurity student at Taylor's University 🎓<br/>
-  Focused on Blue Team operations, cloud security, and building practical detection & network analysis tools 🛡️
+  Interested on Blue Team, Cyber Risk and building practical detection & Network Analysis Tools🛡️
 </p>
 
 <!-- Socials / LinkedIn -->
@@ -26,7 +26,6 @@
   <img src="https://shields.io" alt="Linux" />
   <img src="https://shields.io" alt="AWS" />
   <img src="https://shields.io" alt="Wireshark" />
-  <img src="https://shields.io" alt="Git" />
 </p>
 
 <h3 align="center">My GitHub Stats</h3>
