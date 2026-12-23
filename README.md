@@ -19,26 +19,34 @@
   </a>
 </p>
 
-<h3 align="center">Skills & Technology Stack</h3>
+<h3 align="center">Skills & Tools</h3>
+
+<p align="center">
+  <b>Tools</b><br/>
+  <img src="https://img.shields.io/badge/Wazuh-3585F9?style=flat-square" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=flat-square" alt="Sysmon" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal" />
+  <img src="https://img.shields.io/badge/CyberChef-2E7D32?style=flat-square" alt="CyberChef" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap" />
+  <img src="https://img.shields.io/badge/URLScan-333333?style=flat-square" alt="URLScan" />
+</p>
+
+<p align="center">
+  <b>Skills</b><br/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Linux_CLI-555555?style=flat-square&logo=linux&logoColor=white" alt="Linux CLI" />
+  <img src="https://img.shields.io/badge/Networking-00695C?style=flat-square" alt="Networking" />
+  <img src="https://img.shields.io/badge/Simple_SOC_Triage-8E24AA?style=flat-square" alt="Simple SOC Triage" />
+  <img src="https://img.shields.io/badge/Simple_Risk_Register-C62828?style=flat-square" alt="Simple Risk Register" />
+</p>
 
 <p align="center">
   <b>Languages</b><br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-</p>
-
-<p align="center">
-  <b>Security & Networking</b><br/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-</p>
-
-<p align="center">
-  <b>Platforms & Tools</b><br/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  English · Mandarin · Malay
 </p>
 
 <h3 align="center">My GitHub Stats</h3>
