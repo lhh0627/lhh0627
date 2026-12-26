@@ -29,8 +29,8 @@
       <code>Python</code>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/lhh0627/Malicious-Email-Analysis-Threat-Intelligence-Extraction">Phishing Email Analysis</a></h4>
-      <p>Simulated lab investigating a credential-harvesting campaign through email headers and IOC extraction.</p>
+      <h4><a href="https://github.com/lhh0627/Suspicious-Email-Detector-Threat-Intelligence-Extraction">Phishing Email Analysis</a></h4>
+      <p>PhishGuard is a student-built web app that checks emails and screenshots for signs of phishing, explains the risk in plain language, and teaches phishing analysis through a short course. Built with Python and Streamlit.</p>
       <code>Threat Intelligence</code>
     </td>
   </tr>
